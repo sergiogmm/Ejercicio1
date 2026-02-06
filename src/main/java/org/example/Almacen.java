@@ -1,5 +1,14 @@
 package org.example;
 
+import lombok.*;
+
+@Data
+@Getter
+@Setter
+@AllArgsConstructor
+@Builder
+@EqualsAndHashCode
+@RequiredArgsConstructor
 public class Almacen {
     private String nombre;
     private int prodsDisponibles=0;
